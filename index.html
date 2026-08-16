@@ -17,7 +17,7 @@
     <title>My Portfolio</title>
 </head>
 
-<body>
+<body data-bs-spy="scroll" data-bs-target="#navbarNav" data-bs-offset="80" tabindex="0">
     <!-- Navbar -->
     <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
         <div class="container">
@@ -29,25 +29,380 @@
             <div class="collapse navbar-collapse" id="navbarNav" >
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                        <a class="nav-link active" aria-current="page" href="#home">Home</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#">About</a>
+                        <a class="nav-link" href="#about">About</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#">Projects</a>
+                        <a class="nav-link" href="#skills">Skills</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#">Contact</a>
+                        <a class="nav-link" href="#projects">Projects</a>
                     </li>
-                    
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+
                 </ul>
             </div>
         </div>
     </nav>
-    
+
+    <!-- Hero -->
+    <section id="home" class="hero d-flex align-items-center">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-7 text-center text-lg-start">
+                    <p class="text-uppercase fw-semibold mb-2 hero-eyebrow">Hello, I'm</p>
+                    <h1 class="display-3 mb-3">Ekta Savale</h1>
+                    <h2 class="h4 fw-normal mb-4">Front-End Developer &amp; Web Designer</h2>
+                    <p class="lead mb-4 mx-auto mx-lg-0" style="max-width: 560px;">
+                        I build clean, responsive and accessible websites with HTML, CSS,
+                        Bootstrap and JavaScript.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start">
+                        <a href="#projects" class="btn btn-primary btn-lg px-4">View My Work</a>
+                        <a href="#contact" class="btn btn-outline-primary btn-lg px-4">Hire Me</a>
+                    </div>
+                    <div class="d-flex gap-3 mt-4 justify-content-center justify-content-lg-start social-links">
+                        <a href="https://github.com/ektasavale" target="_blank" rel="noopener" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="mailto:ektasavale01@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-5 text-center">
+                    <div class="hero-avatar mx-auto d-flex align-items-center justify-content-center">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section-padding bg-white">
+        <div class="container">
+            <div class="section-title">
+                <h2>About Me</h2>
+                <p class="text-muted">A little bit about my background</p>
+            </div>
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6">
+                    <h3 class="h4 mb-3">Turning ideas into interactive experiences</h3>
+                    <p>
+                        I'm a front-end developer who enjoys crafting user interfaces that are
+                        simple, fast and pleasant to use. I focus on responsive layouts,
+                        semantic markup and reusable components.
+                    </p>
+                    <p>
+                        When I'm not coding, I'm exploring new design trends and improving my
+                        skills through personal projects.
+                    </p>
+                    <ul class="list-unstyled row row-cols-1 row-cols-sm-2 g-2 mt-3">
+                        <li class="col"><i class="fas fa-check text-primary me-2"></i>Responsive Design</li>
+                        <li class="col"><i class="fas fa-check text-primary me-2"></i>Clean Code</li>
+                        <li class="col"><i class="fas fa-check text-primary me-2"></i>Bootstrap 5</li>
+                        <li class="col"><i class="fas fa-check text-primary me-2"></i>Version Control</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary mt-3">Let's Talk</a>
+                </div>
+                <div class="col-lg-6">
+                    <div class="row g-4 text-center">
+                        <div class="col-6">
+                            <div class="card border-0 shadow-sm h-100 stat-card">
+                                <div class="card-body">
+                                    <h3 class="h2 text-primary mb-0">10+</h3>
+                                    <p class="text-muted mb-0">Projects Built</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="card border-0 shadow-sm h-100 stat-card">
+                                <div class="card-body">
+                                    <h3 class="h2 text-primary mb-0">1+</h3>
+                                    <p class="text-muted mb-0">Years Learning</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="card border-0 shadow-sm h-100 stat-card">
+                                <div class="card-body">
+                                    <h3 class="h2 text-primary mb-0">5+</h3>
+                                    <p class="text-muted mb-0">Technologies</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="card border-0 shadow-sm h-100 stat-card">
+                                <div class="card-body">
+                                    <h3 class="h2 text-primary mb-0">100%</h3>
+                                    <p class="text-muted mb-0">Dedication</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>My Skills</h2>
+                <p class="text-muted">Tools and technologies I work with</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="fw-semibold">HTML5</span><span>90%</span>
+                        </div>
+                        <div class="progress" role="progressbar" aria-label="HTML5" aria-valuenow="90"
+                            aria-valuemin="0" aria-valuemax="100">
+                            <div class="progress-bar" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="fw-semibold">CSS3</span><span>85%</span>
+                        </div>
+                        <div class="progress" role="progressbar" aria-label="CSS3" aria-valuenow="85" aria-valuemin="0"
+                            aria-valuemax="100">
+                            <div class="progress-bar" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="fw-semibold">Bootstrap</span><span>80%</span>
+                        </div>
+                        <div class="progress" role="progressbar" aria-label="Bootstrap" aria-valuenow="80"
+                            aria-valuemin="0" aria-valuemax="100">
+                            <div class="progress-bar" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="fw-semibold">JavaScript</span><span>70%</span>
+                        </div>
+                        <div class="progress" role="progressbar" aria-label="JavaScript" aria-valuenow="70"
+                            aria-valuemin="0" aria-valuemax="100">
+                            <div class="progress-bar" style="width: 70%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="row row-cols-2 row-cols-lg-3 g-3 text-center">
+                        <div class="col">
+                            <div class="card border-0 shadow-sm h-100 skill-card">
+                                <div class="card-body">
+                                    <i class="fab fa-html5 fa-2x text-primary mb-2"></i>
+                                    <p class="mb-0 fw-semibold">HTML</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card border-0 shadow-sm h-100 skill-card">
+                                <div class="card-body">
+                                    <i class="fab fa-css3-alt fa-2x text-primary mb-2"></i>
+                                    <p class="mb-0 fw-semibold">CSS</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card border-0 shadow-sm h-100 skill-card">
+                                <div class="card-body">
+                                    <i class="fab fa-bootstrap fa-2x text-primary mb-2"></i>
+                                    <p class="mb-0 fw-semibold">Bootstrap</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card border-0 shadow-sm h-100 skill-card">
+                                <div class="card-body">
+                                    <i class="fab fa-js fa-2x text-primary mb-2"></i>
+                                    <p class="mb-0 fw-semibold">JavaScript</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card border-0 shadow-sm h-100 skill-card">
+                                <div class="card-body">
+                                    <i class="fab fa-git-alt fa-2x text-primary mb-2"></i>
+                                    <p class="mb-0 fw-semibold">Git</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card border-0 shadow-sm h-100 skill-card">
+                                <div class="card-body">
+                                    <i class="fab fa-github fa-2x text-primary mb-2"></i>
+                                    <p class="mb-0 fw-semibold">GitHub</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section-padding bg-white">
+        <div class="container">
+            <div class="section-title">
+                <h2>My Projects</h2>
+                <p class="text-muted">Some of the things I have built</p>
+            </div>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm project-card">
+                        <div class="project-thumb d-flex align-items-center justify-content-center">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="h5 card-title">Restaurant Landing Page</h3>
+                            <p class="card-text">A responsive landing page with a menu grid, gallery and
+                                reservation form built using Bootstrap components.</p>
+                            <span class="badge badge-tech">HTML</span>
+                            <span class="badge badge-tech">CSS</span>
+                            <span class="badge badge-tech">Bootstrap</span>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-4">
+                            <a href="#" class="btn btn-sm btn-primary">Live Demo</a>
+                            <a href="#" class="btn btn-sm btn-outline-primary">Source Code</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm project-card">
+                        <div class="project-thumb d-flex align-items-center justify-content-center">
+                            <i class="fas fa-cloud-sun"></i>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="h5 card-title">Weather App</h3>
+                            <p class="card-text">A small JavaScript app that fetches live weather data and
+                                displays forecasts in responsive cards.</p>
+                            <span class="badge badge-tech">JavaScript</span>
+                            <span class="badge badge-tech">API</span>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-4">
+                            <a href="#" class="btn btn-sm btn-primary">Live Demo</a>
+                            <a href="#" class="btn btn-sm btn-outline-primary">Source Code</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm project-card">
+                        <div class="project-thumb d-flex align-items-center justify-content-center">
+                            <i class="fas fa-list-check"></i>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="h5 card-title">Task Manager</h3>
+                            <p class="card-text">A to-do application with filters and local storage so tasks
+                                persist between visits.</p>
+                            <span class="badge badge-tech">JavaScript</span>
+                            <span class="badge badge-tech">LocalStorage</span>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-4">
+                            <a href="#" class="btn btn-sm btn-primary">Live Demo</a>
+                            <a href="#" class="btn btn-sm btn-outline-primary">Source Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>Get In Touch</h2>
+                <p class="text-muted">Have a project in mind? Let's work together</p>
+            </div>
+            <div class="row g-5">
+                <div class="col-lg-5">
+                    <div class="d-flex mb-4">
+                        <i class="fas fa-envelope contact-icon me-3"></i>
+                        <div>
+                            <h3 class="h6 mb-1">Email</h3>
+                            <a href="mailto:ektasavale01@gmail.com">ektasavale01@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="d-flex mb-4">
+                        <i class="fas fa-location-dot contact-icon me-3"></i>
+                        <div>
+                            <h3 class="h6 mb-1">Location</h3>
+                            <p class="mb-0 text-muted">India</p>
+                        </div>
+                    </div>
+                    <div class="d-flex">
+                        <i class="fab fa-github contact-icon me-3"></i>
+                        <div>
+                            <h3 class="h6 mb-1">GitHub</h3>
+                            <a href="https://github.com/ektasavale" target="_blank"
+                                rel="noopener">github.com/ektasavale</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <form id="contactForm" class="row g-3 needs-validation" novalidate>
+                        <div class="col-md-6">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" class="form-control" id="name" placeholder="Your name" required>
+                            <div class="invalid-feedback">Please enter your name.</div>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" placeholder="you@example.com" required>
+                            <div class="invalid-feedback">Please enter a valid email address.</div>
+                        </div>
+                        <div class="col-12">
+                            <label for="subject" class="form-label">Subject</label>
+                            <input type="text" class="form-control" id="subject" placeholder="Project enquiry" required>
+                            <div class="invalid-feedback">Please enter a subject.</div>
+                        </div>
+                        <div class="col-12">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" rows="5" placeholder="Tell me about your project"
+                                required></textarea>
+                            <div class="invalid-feedback">Please enter a message.</div>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-primary px-4">Send Message</button>
+                        </div>
+                        <div class="col-12">
+                            <div id="formSuccess" class="alert alert-success d-none mb-0" role="alert">
+                                Thanks for reaching out! I'll get back to you soon.
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-4 bg-dark text-white-50">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+            <p class="mb-0">&copy; 2026 Ekta Savale. All rights reserved.</p>
+            <div class="d-flex gap-3 footer-links">
+                <a href="https://github.com/ektasavale" target="_blank" rel="noopener" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:ektasavale01@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
 </body>
 
 </html>
