@@ -1,43 +1,187 @@
-body{
-    font-family :'Popins',sans-serif;
-    color:#2c3e50;
-    background-color: #ecf0f1; 
-    overflow-x:hidden;
+html {
     scroll-behavior: smooth;
-    transition: all 0.4s ease;
 }
-h1,h2, h3, h4, h5, h6{
-    font-family: 'Popins' ,sans-serif;
-    font-weight : 700;
-    color:#2c3e50;
-}
-.section-padding{
-    padding :100px 0;
-}
-.section-title{
-    position:relative;
-    margin-bottom:60px;
-    text-align :center;
-}
-a{
-    text-decoration:none;
-}
-/* Navbar */
-.navbar-brand{
-    padding: 13px 0;
-    transition :all 0.4s ease;
-    background-color:#ecf0f1;
-    font-size:28px;
- }
 
-.nav-link{
-    font-weight: 500;
-    margin:0 10px ;
-    position:relative;
-    color:#2c3e50;
-
+body {
+    background: #0d0b12;
+    color: #f5f3f7;
+    font-family: Arial, sans-serif;
 }
-.nav-link:hover{
-    color:#5f768d;
-    background-color: rgb(144, 190, 231);
+
+section {
+    scroll-margin-top: 70px;
+}
+
+.text-purple {
+    color: #b56cff !important;
+}
+
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+    background: rgba(13, 11, 18, 0.95);
+    border-bottom: 1px solid #292033;
+}
+
+.navbar-brand span {
+    color: #b56cff;
+}
+
+.nav-link {
+    color: #bbb3c5 !important;
+}
+
+.nav-link:hover {
+    color: #b56cff !important;
+}
+
+
+/* ================= HERO ================= */
+
+.hero {
+    background:
+        radial-gradient(circle at 80% 40%, #32115a55, transparent 35%),
+        #0d0b12;
+}
+
+.hero h1 span {
+    color: #b56cff;
+    text-shadow: 0 0 20px #b56cff88;
+}
+
+.hero-card {
+    background: #17131f;
+    border: 1px solid #35264a;
+    box-shadow: 0 0 30px #8c45d622;
+}
+
+.code-icon {
+    font-size: 70px;
+    color: #b56cff;
+    text-shadow: 0 0 20px #b56cff;
+}
+
+
+/* ================= BUTTONS ================= */
+
+.btn-purple {
+    background: #a855f7;
+    color: white;
+    border: none;
+}
+
+.btn-purple:hover {
+    background: #c084fc;
+    color: white;
+    box-shadow: 0 0 20px #a855f777;
+}
+
+.btn-outline-purple {
+    border: 1px solid #a855f7;
+    color: #c084fc;
+}
+
+.btn-outline-purple:hover {
+    background: #a855f7;
+    color: white;
+}
+
+
+/* ================= CARDS ================= */
+
+.custom-card,
+.skill-card,
+.project-card {
+    background: #17131f;
+    color: #f5f3f7;
+    border: 1px solid #2d223d !important;
+}
+
+.custom-card {
+    box-shadow: 0 10px 30px #00000033;
+}
+
+
+/* ================= SKILLS ================= */
+
+.skills-section {
+    background: #121018;
+}
+
+.skill-card {
+    transition: 0.3s;
+}
+
+.skill-card:hover,
+.project-card:hover {
+    transform: translateY(-7px);
+    border-color: #a855f7 !important;
+    box-shadow: 0 0 25px #a855f733;
+}
+
+.skill-card i {
+    font-size: 40px;
+    color: #b56cff;
+}
+
+
+/* ================= PROJECTS ================= */
+
+.project-card {
+    transition: 0.3s;
+}
+
+.project-icon {
+    font-size: 40px;
+    color: #b56cff;
+}
+
+.badge {
+    background: #29163d;
+    color: #c084fc;
+    margin-right: 5px;
+    padding: 7px 10px;
+}
+
+
+/* ================= CONTACT ================= */
+
+.contact-section {
+    background:
+        radial-gradient(circle at center, #32115a55, transparent 50%),
+        #121018;
+}
+
+.social-link {
+    color: #b56cff;
+    font-size: 25px;
+    transition: 0.3s;
+}
+
+.social-link:hover {
+    color: #c084fc;
+    text-shadow: 0 0 15px #b56cff;
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+    background: #09070d;
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 768px) {
+
+    .hero {
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
 }
