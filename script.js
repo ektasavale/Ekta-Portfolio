@@ -1,3 +1,22 @@
+// Highlight the nav link of the section currently in view
+var scrollSpy = new bootstrap.ScrollSpy(document.body, {
+    target: '#navbarNav',
+    offset: 90
+});
+
+// Section offsets are cached, so recompute them when the layout changes
+window.addEventListener('load', function () {
+    scrollSpy.refresh();
+});
+
+var resizeTimer;
+window.addEventListener('resize', function () {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(function () {
+        scrollSpy.refresh();
+    }, 150);
+});
+
 // Close the mobile navbar after a nav link is clicked
 document.querySelectorAll('#navbarNav .nav-link').forEach(function (link) {
     link.addEventListener('click', function () {
