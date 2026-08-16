@@ -1,0 +1,43 @@
+body{
+    font-family :'Popins',sans-serif;
+    color:#2c3e50;
+    background-color: #ecf0f1; 
+    overflow-x:hidden;
+    scroll-behavior: smooth;
+    transition: all 0.4s ease;
+}
+h1,h2, h3, h4, h5, h6{
+    font-family: 'Popins' ,sans-serif;
+    font-weight : 700;
+    color:#2c3e50;
+}
+.section-padding{
+    padding :100px 0;
+}
+.section-title{
+    position:relative;
+    margin-bottom:60px;
+    text-align :center;
+}
+a{
+    text-decoration:none;
+}
+/* Navbar */
+.navbar-brand{
+    padding: 13px 0;
+    transition :all 0.4s ease;
+    background-color:#ecf0f1;
+    font-size:28px;
+ }
+
+.nav-link{
+    font-weight: 500;
+    margin:0 10px ;
+    position:relative;
+    color:#2c3e50;
+
+}
+.nav-link:hover{
+    color:#5f768d;
+    background-color: rgb(144, 190, 231);
+}
